@@ -25,13 +25,15 @@
 
 ## Repositories
 
+Nibfin is developed in public by its maintainer, [@taco3064](https://github.com/taco3064), and its source is kept under that account. This organization is Nibfin's official home on GitHub and holds the example project.
+
 | Repository | What it is |
 | --- | --- |
-| [reading-list](https://github.com/Nibfin/reading-list) | A small example project for trying Nibfin |
 | [nibfin-core](https://github.com/taco3064/nibfin-core) | The delivery engine, the Nibfin Worker, Nibfin MCP and the Claude Code plugins |
 | [gh-nibfin](https://github.com/taco3064/gh-nibfin) | `gh nibfin`, the GitHub CLI extension, the Dashboard and the docs website |
 | [nibfin-e2e](https://github.com/taco3064/nibfin-e2e) | End-to-end acceptance, written only from the product's rules |
 | [nibfin-plugin](https://github.com/taco3064/nibfin-plugin) | Nibfin Plus, the optional App that files alerts, upgrades and errors as Issues |
+| [reading-list](https://github.com/Nibfin/reading-list) | The official example project for trying Nibfin |
 
 Nibfin builds itself with the same pipeline; watch it on the [Live page](https://nibfin.com/live/).
 
