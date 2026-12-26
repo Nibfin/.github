@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://nibfin.com/quick-start/"><b>Quick start</b></a> ·
+  <a href="https://claude.ai/directory/nibfin">Add to Claude</a> ·
   <a href="https://nibfin.com/how-it-works/">How it works</a> ·
   <a href="https://nibfin.com/mcp/">Use it from Claude</a> ·
   <a href="https://nibfin.com/live/">Live</a> ·
